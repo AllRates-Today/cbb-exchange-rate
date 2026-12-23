@@ -32,42 +32,42 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Central Bank of Bahrain — 33 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Central Bank of Bahrain — 33 rates. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | AED | BHD | reference | 0.102391 |
 | ANG | BHD | reference | 0.210101 |
-| AUD | BHD | reference | 0.244208 |
+| AUD | BHD | reference | 0.244678 |
 | BDT | BHD | reference | 0.003012 |
-| CAD | BHD | reference | 0.261813 |
-| CHF | BHD | reference | 0.434249 |
-| CNY | BHD | reference | 0.056065 |
-| EGP | BHD | reference | 0.006974 |
-| EUR | BHD | reference | 0.402351 |
-| GBP | BHD | reference | 0.480444 |
-| HKD | BHD | reference | 0.048023 |
+| CAD | BHD | reference | 0.262141 |
+| CHF | BHD | reference | 0.434952 |
+| CNY | BHD | reference | 0.056071 |
+| EGP | BHD | reference | 0.006988 |
+| EUR | BHD | reference | 0.402332 |
+| GBP | BHD | reference | 0.480876 |
+| HKD | BHD | reference | 0.048008 |
 | IDR | BHD | reference | 0.00002 |
-| ILS | BHD | reference | 0.11323 |
-| INR | BHD | reference | 0.004071 |
-| JOD | BHD | reference | 0.530514 |
-| JPY | BHD | reference | 0.002326 |
-| KWD | BHD | reference | 1.212383 |
+| ILS | BHD | reference | 0.112861 |
+| INR | BHD | reference | 0.004053 |
+| JOD | BHD | reference | 0.530402 |
+| JPY | BHD | reference | 0.002327 |
+| KWD | BHD | reference | 1.202402 |
 | LBP | BHD | reference | 0.000004 |
-| LKR | BHD | reference | 0.001129 |
-| MAD | BHD | reference | 0.036361 |
-| NOK | BHD | reference | 0.037805 |
-| NPR | BHD | reference | 0.002545 |
-| NZD | BHD | reference | 0.202068 |
-| OMR | BHD | reference | 0.976809 |
-| PHP | BHD | reference | 0.005858 |
-| PKR | BHD | reference | 0.001362 |
-| QAR | BHD | reference | 0.103169 |
-| SAR | BHD | reference | 0.10026 |
-| SGD | BHD | reference | 0.289104 |
-| THB | BHD | reference | 0.011013 |
-| TND | BHD | reference | 0.120597 |
-| TRY | BHD | reference | 0.007307 |
+| LKR | BHD | reference | 0.001128 |
+| MAD | BHD | reference | 0.03649 |
+| NOK | BHD | reference | 0.037884 |
+| NPR | BHD | reference | 0.002534 |
+| NZD | BHD | reference | 0.202614 |
+| OMR | BHD | reference | 0.976822 |
+| PHP | BHD | reference | 0.005854 |
+| PKR | BHD | reference | 0.001357 |
+| QAR | BHD | reference | 0.103163 |
+| SAR | BHD | reference | 0.100262 |
+| SGD | BHD | reference | 0.289082 |
+| THB | BHD | reference | 0.01105 |
+| TND | BHD | reference | 0.120587 |
+| TRY | BHD | reference | 0.007304 |
 | USD | BHD | reference | 0.376081 |
 
 </details>
